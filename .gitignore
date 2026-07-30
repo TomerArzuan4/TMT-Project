@@ -1,0 +1,7 @@
+build/
+node_modules/
+
+ex4.md
+api/public/uploads/misc/*
+.env
+data/data.txt
